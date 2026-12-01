@@ -166,7 +166,7 @@ pnpm dlx shadcn-ui@latest init
 ## Arquivos a Criar
 
 ```
-fis360/
+arckhe-fis360/
 ├── package.json
 ├── pnpm-workspace.yaml
 ├── turbo.json

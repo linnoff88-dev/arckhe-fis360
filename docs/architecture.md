@@ -131,7 +131,7 @@
 ## 3. Estrutura do Monorepo
 
 ```
-fis360/
+arckhe-fis360/
 ├── apps/
 │   ├── api/                      # Backend Express
 │   │   ├── src/
