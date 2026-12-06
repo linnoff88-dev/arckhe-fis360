@@ -1,10 +1,10 @@
-[![arckhe-fis360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fis360/)
+[![arckhe-fis360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fis360/guia/)
 
 # arckhe-fis360 — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-fis360/
+**URL:** https://linnoff88-dev.github.io/arckhe-fis360/guia/
 
 ## Estrutura
 
@@ -17,7 +17,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-fis360/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-fis360/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-fis360)
 
 ---
