@@ -1,25 +1,25 @@
-[![arckhe-fis360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fis360/guia/)
-
 # arckhe-fis360 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-fis360](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fis360/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-fis360/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-fis360/guia/](https://linnoff88-dev.github.io/arckhe-fis360/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.bmad-core/` | Conteúdo publicado |
-| `.claude/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `docs/` | Conteúdo publicado |
+- `doc`
+- `docs`
+- `guia`
+- `package-lock.json`
+- `package.json`
 
-## Navegação
+## Na mesma família (N9)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-fis360/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-fis360)
+Outros projetos do núcleo **N9** — Verticais de negócio / atendimento (atende-*, reserva-*):
+
+- [visagismo-b](https://linnoff88-dev.github.io/arckhe-visagismo-b/guia/)
+- [alerta-conserta-motor](https://linnoff88-dev.github.io/arckhe-alerta-conserta-motor/guia/)
+- [atende-leads](https://linnoff88-dev.github.io/arckhe-atende-leads/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-fis360](https://github.com/linnoff88-dev/arckhe-fis360)
+ARCKHÉ AI · [arckhe-fis360](https://github.com/linnoff88-dev/arckhe-fis360)
